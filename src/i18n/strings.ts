@@ -3,7 +3,7 @@ import type { LocaleCode } from './locales';
 interface Strings {
   meta: { title: string; description: string };
   nav: { language: string; download: string; downloadShort: string };
-  hero: { eyebrow: string; title: string; lead: string; note: string };
+  hero: { eyebrow: string; title: string; lead: string };
   screens: { plan: string; workout: string; history: string };
   features: { title: string; text: string }[];
   bodyCheck: {
@@ -40,7 +40,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'Trainings-App für iPhone',
       title: 'Loqqa merkt sich alles. Du hebst.',
       lead: 'Loqqa führt dich durch deinen Plan, merkt sich jedes Gewicht und zeigt dir, was du beim nächsten Mal schlagen musst.',
-      note: 'Kostenlos starten',
     },
     screens: {
       plan: 'Loqqa: Trainingsplan mit den Trainings der Woche',
@@ -87,7 +86,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'Workout app for iPhone',
       title: 'Loqqa remembers everything. You lift.',
       lead: 'Loqqa guides you through your plan, remembers every weight and shows you what to beat next time.',
-      note: 'Start for free',
     },
     screens: {
       plan: 'Loqqa: training plan with the workouts of the week',
@@ -134,7 +132,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'App de treino para iPhone',
       title: 'O Loqqa lembra-se de tudo. Tu levantas.',
       lead: 'O Loqqa guia-te pelo teu plano, lembra-se de cada peso e mostra-te o que tens de superar da próxima vez.',
-      note: 'Começa grátis',
     },
     screens: {
       plan: 'Loqqa: plano de treino com os treinos da semana',
@@ -189,7 +186,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'App de treino para iPhone',
       title: 'O Loqqa lembra de tudo. Você levanta.',
       lead: 'O Loqqa guia você pelo seu plano, lembra cada peso e mostra o que você precisa superar da próxima vez.',
-      note: 'Comece grátis',
     },
     screens: {
       plan: 'Loqqa: plano de treino com os treinos da semana',
@@ -244,7 +240,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'iPhone 운동 앱',
       title: '기억은 Loqqa가, 운동은 당신이.',
       lead: 'Loqqa가 플랜을 안내하고, 모든 무게를 기억하고, 다음에 넘어야 할 기록을 보여줍니다.',
-      note: '무료로 시작',
     },
     screens: {
       plan: 'Loqqa: 이번 주 운동이 담긴 플랜',
@@ -293,7 +288,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'App de entrenamiento para iPhone',
       title: 'Loqqa lo recuerda todo. Tú levantas.',
       lead: 'Loqqa te guía por tu plan, recuerda cada peso y te muestra lo que tienes que superar la próxima vez.',
-      note: 'Empieza gratis',
     },
     screens: {
       plan: 'Loqqa: plan de entrenamiento con los entrenamientos de la semana',
@@ -348,7 +342,6 @@ export const STRINGS: Record<LocaleCode, Strings> = {
       eyebrow: 'App d’entraînement pour iPhone',
       title: 'Loqqa retient tout. Toi, tu soulèves.',
       lead: 'Loqqa te guide dans ton programme, retient chaque poids et te montre ce que tu dois battre la prochaine fois.',
-      note: 'Commence gratuitement',
     },
     screens: {
       plan: 'Loqqa : programme d’entraînement avec les séances de la semaine',
