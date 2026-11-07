@@ -57,7 +57,7 @@ app shows): `npm run legal:sync` copies them into `src/content/legal/` after the
 German is binding. The imprint takes the
 operator's details from `src/config.ts`, as the terms state them.
 
-`APP_STORE_URL` in `src/config.ts` is `#` until the app is in the App Store.
+`APP_STORE_URL` in `src/config.ts` is the app's App Store page (Apple ID 6826156839).
 
 ## Hosting
 
